@@ -11,8 +11,8 @@ POST /api/operations
 
 ```
 
-## 2 Player Join
-As players join the game, the server should be notified of their presence.
+## 2 Player
+As players join the game or is involved in an event, the server should be notified of their presence.
 
 ##### Request
 ```json
